@@ -54,8 +54,6 @@ install(TARGETS eagleye_navigation
   INCLUDES DESTINATION include
 )
 
-ament_target_dependencies(eagleye_navigation)
-
 install(TARGETS eagleye_navigation
   DESTINATION lib/${PROJECT_NAME}
 )
