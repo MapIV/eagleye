@@ -52,9 +52,9 @@
 #include "eagleye_msgs/msg/angular_velocity_offset.hpp"
 #include "eagleye_msgs/msg/acc_y_offset.hpp"
 #include "eagleye_msgs/msg/rolling.hpp"
-#include <tf2_ros/buffer.h>
-#include <tf2_ros/transform_listener.h>
-#include <tf2_ros/transform_broadcaster.h>
+#include <tf2_ros/buffer.hpp>
+#include <tf2_ros/transform_listener.hpp>
+#include <tf2_ros/transform_broadcaster.hpp>
 #ifdef ROS_DISTRO_GALACTIC
 #include <tf2_geometry_msgs/tf2_geometry_msgs.h>
 #else
